@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    double dikdortgenAlan, ucgenAlan;
+
+    cout << "Dikdörtgenin alanını gir: ";
+    cin >> dikdortgenAlan;
+
+    cout << "Üçgenin alanını gir: ";
+    cin >> ucgenAlan;
+
+    int sonuc = dikdortgenAlan / ucgenAlan;
+
+    cout << "\nDikdörtgene sığacak üçgen sayısı: " << sonuc << endl;
+
+    return 0;
+}
